@@ -18,7 +18,7 @@ to unmeasured biases in a subgroup in which the treatment effect
 is larger or more stable.  The submax or subgroup maximum method
 looks at an overall test and subgroup tests, correcting for
 multiple testing using the joint distribution of the tests.
-The submax method was proposed by Lee et al. (2017).
+The submax method was proposed by Lee et al. (2018).
 }
 \usage{
 submax(y, cmat, gamma = 1, alternative = "greater", alpha = 0.05, rnd = 2, fast=FALSE)
@@ -32,7 +32,7 @@ to produce a robust test.  If y contains the outcomes themselves, then
 the outcomes are permuted in the manner of a permutational t-test.
 
 More precisely, y contains the scores \eqn{q[gij]} discussed in section 2.1
-of Lee et al. (2017).  If every matched set gi is a pair, then y may be
+of Lee et al. (2018).  If every matched set gi is a pair, then y may be
 a vector of treated-minus-control pair differences, \eqn{q[gi1]-q[gi2]}.
 
 If there are I matched pairs, then y can be either a vector of length I giving
@@ -88,7 +88,7 @@ slower but more precise, more stable.  See details.
 }
 }
 \details{
-The submax procedure is developed by Lee et al. (2017),
+The submax procedure is developed by Lee et al. (2018),
 and the example reproduces analyses from that paper.
 
 The submax() function rejects the null hypothesis
@@ -131,7 +131,7 @@ For almost all users, there will be no need to alter the code.
 \value{
 \item{maxdeviate }{The submax or subgroup maximum statistic.  It
 is the maximum standardized deviate for the several columns of
-cmat.  In Lee et al. (2017), this is \eqn{D[\Gamma max]}}.
+cmat.  In Lee et al. (2018), this is \eqn{D[\Gamma max]}}.
 \item{critical.constant }{If maxdeviate >= critical.constant,
 the global null hypothesis of no treatment effect is
 rejected at level \eqn{\alpha} in the presence of a bias
@@ -157,9 +157,7 @@ Gastwirth, J. L., Krieger, A. M. and Rosenbaum, P. R. (2000).
 Asymptotic separability in sensitivity analysis.
 J. Roy. Statist. Soc. B. 62 545-555. <doi:10.1111/1467-9868.00249>
 
-Lee, K., Small, D. S. and Rosenbaum, P. R. (2017). A new, powerful
-approach to the study of effect modification in observational
-studies. <arXiv:1702.00525>.
+Lee, K., Small, D. S., & Rosenbaum, P. R. (2018) <doi:10.1111/biom.12884> A powerful approach to the study of moderate effect modification in observational studies. Biometrics, 74(4), 1161-1170.
 
 Marcus, R., Eric, P. and Gabriel, K. R. (1976). On closed testing
 procedures with special reference to ordered analysis of variance.
@@ -182,7 +180,7 @@ themselves, not the global null hypothesis.  This is possible
 by using closed testing (Marcus et al. 1976), which may entail
 several calls to
 submax().  Before using closed testing, it is suggested that
-you read the section in Lee et al. (2017) discussing closed
+you read the section in Lee et al. (2018) discussing closed
 testing.
 
 A 2-sided, \eqn{\alpha}-level test may be obtained by performing
@@ -194,13 +192,13 @@ for testing two hypotheses.
 }
 
 \examples{
-# Reproduces parts of Table 2 of Lee et al. (2017).
+# Reproduces parts of Table 2 of Lee et al. (2018).
 data(Active)
 submax(Active$delta,Active[,1:7],gamma=1.77,alternative="less",fast=TRUE)
 amplify(1.77,c(2,3,4))
 
 # Reproduces the closed-testing analysis in
-#Section 4 of Lee et al. (2017)
+#Section 4 of Lee et al. (2018)
 submax(Active$delta,Active[,c(3,5)],gamma=1.4,alternative="less",fast=TRUE)
 
 # See also the examples for the score() function.

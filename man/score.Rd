@@ -164,13 +164,13 @@ intervals for location. Biometrika 66 163--166. (Introduces
 exact permutation tests based on M-statistics by redefining
 the scaling parameter.)
 
-Rosenbaum, P. R. (2007). Sensitivity analysis for m-estimates, tests
+Rosenbaum, P. R. (2007) <doi:10.1111/j.1541-0420.2006.00717.x> Sensitivity analysis for m-estimates, tests
 and confidence intervals in matched observational studies.
-Biometrics 63 456-64. (R package sensitivitymv) <doi:10.1111/j.1541-0420.2006.00717.x>
+Biometrics 63 456-64. (R package sensitivitymv)
 
-Rosenbaum, P. R. (2013). Impact of multiple matched controls on
+Rosenbaum, P. R. (2013) <doi:10.1111/j.1541-0420.2012.01821.x> Impact of multiple matched controls on
 design sensitivity in observational studies. Biometrics 69 118-127.
-(Introduces inner trimming.) <doi:10.1111/j.1541-0420.2012.01821.x>
+(Introduces inner trimming.)
 
 Rosenbaum, P. R. (2014). Weighted M-statistics with superior design
 sensitivity in matched observational studies with multiple controls.

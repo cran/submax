@@ -47,12 +47,15 @@ Gastwirth, J. L., Krieger, A. M. and Rosenbaum, P. R. (2000).
 Asymptotic separability in sensitivity analysis.
 J. Roy. Statist. Soc. B. 62 545-555. <doi:10.1111/1467-9868.00249>
 
-Rosenbaum, P. R. (2007). Sensitivity analysis for m-estimates, tests
+Rosenbaum, P. R. (2007) <doi:10.1111/j.1541-0420.2006.00717.x> Sensitivity analysis for m-estimates, tests
 and confidence intervals in matched observational studies.
 Biometrics 63 456-64. (See section 4.)
-<doi:10.1111/j.1541-0420.2006.00717.x>
-}
 
+
+
+Rosenbaum, P. R. (2018) <doi:10.1214/18-AOAS1153> Sensitivity analysis for stratified comparisons in an observational study of the effect of smoking on homocysteine levels. The Annals of Applied Statistics, 12(4), 2312-2334.
+
+}
 
 \examples{
 # The following artificial example computes mscores for a

@@ -20,7 +20,7 @@ This is a matched comparison of the effects of two drug sequences, namely HRZ an
 \references{
 Rao, V. V. N. G., Gupta, E. V. V and Thomas, I. M. Chromosomal aberrations in tuberculosis patients before and after treatment with short-term chemotherapy.  Mutation Research 1991, 259, 13-19.
 
-Rosenbaum, P. R. Sensitivity analysis for m-estimates, tests and confidence intervals in matched observational studies.  Biometrics, 2007, 63, 456-464.
+Rosenbaum, P. R. <doi:10.1111/j.1541-0420.2006.00717.x> Sensitivity analysis for m-estimates, tests and confidence intervals in matched observational studies.  Biometrics, 2007, 63, 456-464.
 }
 \examples{
 # The example reproduces Table 3 in Rosenbaum (2007).

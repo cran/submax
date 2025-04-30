@@ -44,9 +44,7 @@ Returns a vector of values of delta of length(lambda) with names lambda.
 Gastwirth, J. L., Krieger, A. M., Rosenbaum, P. R. (1998) Dual and
 simultaneous sensitivity analysis for matched pairs. Biometrika, 85, 907-920.
 
-Lee, K., Small, D. S., & Rosenbaum, P. R. (2017). A new, powerful
-approach to the study of effect modification in observational
-studies. arXiv:1702.00525.
+Lee, K., Small, D. S., & Rosenbaum, P. R. (2018) <doi:10.1111/biom.12884> A powerful approach to the study of moderate effect modification in observational studies. Biometrics, 74(4), 1161-1170.
 
 Rosenbaum, P. R. and Silber, J. H. (2009) Amplification of sensitivity analysis in observational studies.  Journal of the American Statistical Association, 104, 1398-1405.
 <doi:10.1198/jasa.2009.tm08470>
@@ -65,7 +63,7 @@ The calculations are elementary.
 }
 
 \examples{
-# The following is the calculation in Section 3.1 of Lee et al. (2017).
+# The following is the calculation in Section 3.1 of Lee et al. (2018).
 amplify(1.77,c(2,3,4))
 }
 

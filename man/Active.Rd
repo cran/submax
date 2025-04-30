@@ -9,7 +9,7 @@ Physical Activity and Survival in NHANES
 }
 \description{
 Physical activity and survival in the NHANES I Epidemiologic Follow-up Study or NHEFS.
-This is the example in Lee et al. (2017).  It is patterned after a study by
+This is the example in Lee et al. (2018).  It is patterned after a study by
 Davis et al. (1994).  The NHEFS combined the NHANES I study with follow-up for survival.
 There are 470 matched pairs consisting of a treated group who were quite inactive
 at the time of NHANES I and a matched control group who were very active.
@@ -38,13 +38,13 @@ Additionally, pairs were matched for age, white/nonwhite, years of education,
 employed or not during the previous 3 months, marital status, alcohol consumption
 and dietary quality.  The covariates that were not exactly matched were matched
 by minimizing the total Mahalanobis distance within matched pairs.  Table 1 of
-Lee et al. (2017) shows covariate balance before and after matching.  These
+Lee et al. (2018) shows covariate balance before and after matching.  These
 matching techniques are described in Chapter 8 and Section 9.2 of Rosenbaum (2010).
 The matching is the usual kind in epidemiology and biostatistics, that is,
 so-called without-replacement matching, in
 which no person appears twice.
 
-The example reproduces a row from Table 2 of Lee et al. (2017).
+The example reproduces a row from Table 2 of Lee et al. (2018).
 
 The values in delta in Active are the Prentice-Wilcoxon scores for censored
 paired data proposed by O Brien and Fleming (1987).  Specifically, delta
@@ -55,9 +55,9 @@ earlier censoring time in a matched pair.  These deltas are computed
 separately in 8 = 2x2x2 subgroups defined by
 male/female x poor/notpoor x smoker/nonsmoker.  Separate
 computation of \eqn{\Delta} in subgroups is not needed for the global test of
-no treatment effect at all in section 3.2 of Lee et al. (2017),
+no treatment effect at all in section 3.2 of Lee et al. (2018),
 but it is an aspect of the simultaneous inference by closed
-testing in section 4 of Lee et al. (2017).
+testing in section 4 of Lee et al. (2018).
 
 The NHEFS was, essentially, the NHANES I snapshot survey combined with
 follow-up for survival.  Data on mortality and time of death were collected
@@ -68,7 +68,7 @@ traced at some point through the 1992 follow-up. Tracing rates for each follow-u
 ranged from 90 to 94 percent. See Cox et al. (1997).
 }
 \source{
-The data set was constructed by Kwonsang Lee from the NHEFS; see Lee et al. (2017).
+The data set was constructed by Kwonsang Lee from the NHEFS; see Lee et al. (2018).
 The original NHEFS data are publicly available at the NHANES web-page at CDC.
 }
 \references{
@@ -82,9 +82,7 @@ Murphy, S. P. (1994). Health behaviors and survival among middle aged
 and older men and women in the NHANES I Epidemiologic Follow-Up Study.
 Preventive Medicine, 23, 369-376.
 
-Lee, K., Small, D. S., & Rosenbaum, P. R. (2017). A new, powerful
-approach to the study of effect modification in
-observational studies. <arXiv:1702.00525>.
+Lee, K., Small, D. S., & Rosenbaum, P. R. (2018) <doi:10.1111/biom.12884> A powerful approach to the study of moderate effect modification in observational studies. Biometrics, 74(4), 1161-1170.
 
 O Brien, P. C. and Fleming, T. R. (1987).  A paired Prentice-Wilcoxon
 test for censored paired data.  Biometrics, 43, 169-180.
@@ -97,7 +95,7 @@ Rosenbaum, P. R. (2010). Design of Observational Studies.
 New York: Springer.
 }
 \examples{
-# The example is from Lee et al. (2017).
+# The example is from Lee et al. (2018).
 data(Active)
 submax(Active$delta,Active[,1:7],gamma=1,alternative="less")
 }

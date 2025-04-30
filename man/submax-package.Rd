@@ -20,15 +20,13 @@ The main function is submax().  Also helpful is score().  See their documentatio
 Maintainer: \packageMaintainer{submax}
 }
 \references{
-Lee, K., Small, D. S., & Rosenbaum, P. R. (2017). A new, powerful
-approach to the study of effect modification in observational
-studies. arXiv preprint arXiv:1702.00525.
+Lee, K., Small, D. S., & Rosenbaum, P. R. (2018) <doi:10.1111/biom.12884> A powerful approach to the study of moderate effect modification in observational studies. Biometrics, 74(4), 1161-1170.
 }
 
 \keyword{ package }
 
 \examples{
-#Reproduces parts of Table 2 of Lee et al. (2017)
+#Reproduces parts of Table 2 of Lee et al. (2018)
 data(Active)
 submax(Active$delta,Active[,1:7],gamma=1.70,alternative="less")
 }
